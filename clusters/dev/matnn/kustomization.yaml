@@ -12,6 +12,6 @@ resources:
 #- matnn-ingress.yaml
 #- matnn-configmap.yaml
 - matnn-service.yaml
-- matnn-deployment.yaml
+#- matnn-deployment.yaml
 #- matnn-metallb.yaml
 #- clusterissuer.yaml
