@@ -7,7 +7,7 @@ resources:
 patches:
 #  - path: replica_count.yaml
 #  - path: resource_limits.yaml
-  - path: env.yaml
+#  - path: env.yaml
 
 #configMapGenerator:
 #  - name: matnn-config
