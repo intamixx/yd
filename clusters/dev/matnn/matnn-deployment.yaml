@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: matnn
-  namespace: default
+    #  namespace: default
 spec:
   replicas: 1
   selector:
@@ -67,6 +67,8 @@ spec:
               path: certificate.pem
       - name: nfs
         persistentVolumeClaim:
-          #claimName: nfs-claim
-          claimName: pvc-rwx
+          claimName: longhorn-rwx-pvc
+          #claimName: pvc-rwx
       restartPolicy: Always
+      serviceAccount: matnn-jobset-submitter
+      serviceAccountName: matnn-jobset-submitter
