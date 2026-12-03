@@ -5,9 +5,9 @@ metadata:
   namespace: default
 spec:
   #allocateLoadBalancerNodePorts: true
-  clusterIP: 10.233.3.235
+  clusterIP: 10.43.3.235
   clusterIPs:
-  - 10.233.3.235
+  - 10.43.3.235
     #  externalIPs:
     #  - 10.123.1.4
     #externalTrafficPolicy: Cluster
