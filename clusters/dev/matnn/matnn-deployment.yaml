@@ -5,9 +5,13 @@ metadata:
   namespace: default
 spec:
   replicas: 1
-  selector:
-    matchLabels:
-      app: matnn
+selector:
+  matchExpressions:
+    - key: app
+      operator: In
+      values:
+        - matnn
+        - matnn-primary
   template:
     metadata:
       labels:
