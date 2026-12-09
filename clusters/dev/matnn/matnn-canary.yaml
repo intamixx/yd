@@ -34,3 +34,17 @@ spec:
     threshold: 5
     maxWeight: 50
     stepWeight: 10
+
+    metrics:
+    - name: matnn-error-rate
+      templateRef:
+        name: matnn-error-rate
+      thresholdRange:
+        max: 1
+      interval: 1m
+    - name: matnn-p99-latency
+      templateRef:
+        name: matnn-p99-latency
+      thresholdRange:
+        max: 500
+      interval: 1m
