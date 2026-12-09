@@ -13,5 +13,6 @@ resources:
 #- matnn-configmap.yaml
 - matnn-service.yaml
 - matnn-deployment.yaml
+- matnn-podmonitor.yaml
 #- matnn-metallb.yaml
 #- clusterissuer.yaml
