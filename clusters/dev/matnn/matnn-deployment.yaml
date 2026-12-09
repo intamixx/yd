@@ -12,7 +12,7 @@ spec:
       labels:
         app: matnn
       annotations:
-        flagger-test: "2026-12-09"
+        flagger-test: "2026-12-09-2"
     spec:
       containers:
         - name: matnn
